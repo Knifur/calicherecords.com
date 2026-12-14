@@ -470,7 +470,7 @@ function renderVersion() {
           </div>`).join('') || '<p class="help">Inga ord ändrade – bara noteringar.</p>'}
         <div class="row" style="margin-top:12px"><button class="btn" id="vCopy" style="flex:1">Kopiera rättade texten</button></div>
         <div class="sub-h" style="margin-top:18px">Ny version</div>
-        <p>Klistra in texten precis som den sjungs i den nya a cappellan (rutan är ifylld med den rättade texten – ändra det du ändrat i Suno), välj ljudfilen och ladda upp. Ajsan ser att version ${v.version + 1} finns.</p>
+        <p>Klistra in texten precis som den sjungs i den nya a cappellan (rutan är ifylld med den rättade texten – ändra det du ändrat i Suno), välj ljudfilen och ladda upp. Lyssnaren ser att version ${v.version + 1} finns.</p>
         <label class="field"><span>Text för version ${v.version + 1}</span><textarea id="vText" class="fa" style="min-height:260px;direction:rtl">${esc(lyricsToText(correctedLyrics()))}</textarea></label>
         <label class="field"><span>Ny a cappella (mp3)</span><input type="file" id="vFile" accept="audio/*"></label>
         <div class="row"><button class="btn" id="vNew" style="flex:1">Ladda upp version ${v.version + 1}</button></div>
